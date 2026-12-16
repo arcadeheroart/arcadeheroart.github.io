@@ -138,6 +138,12 @@ section {
   color: var(--text);
   text-align: center;
 }
+.works-hint {
+  margin: -12px 0 24px;
+  color: var(--muted);
+  text-align: center;
+  font-size: 14px;
+}
 
 /* ---------- featured projects ---------- */
 .featured {
