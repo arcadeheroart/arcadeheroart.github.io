@@ -79,7 +79,6 @@ Outside of client work, I’m also a game developer making my own small experime
       logo: "images/placeholder/logo-1.png",
       text: "Character, Environment, VFX Animation, Tilesets, Icons, Store Assets (Achievements, Steam Cards, Emotions, Backgrounds)",
       images: [
-        "images/stuff/slime3k/slime3k-1.png",
         "images/stuff/slime3k/slime3k-achievementicons.png",
         "images/stuff/slime3k/New abilities and meta.png",
         "images/stuff/slime3k/Effects.gif",
