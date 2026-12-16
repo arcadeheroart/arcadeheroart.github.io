@@ -55,6 +55,13 @@ function removeSection(id) {
   section.remove();
 }
 
+function contactButtonsMarkup() {
+  const buttons = [];
+  if (S.email) buttons.push(`<a class="btn" href="mailto:${esc(S.email)}">Email</a>`);
+  (S.socials || []).forEach(s => buttons.push(`<a class="btn alt" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`));
+  return buttons.join("");
+}
+
 function renderChrome(page) {
   document.title = S.pageTitle || S.name;
   document.getElementById("brand").textContent = S.name;
@@ -69,10 +76,24 @@ function renderChrome(page) {
     hasPast ? `<a href="${base}#past-section">Past</a>` : "",
     hasExperience ? `<a href="${base}#experience-section">Experience</a>` : "",
     `<a href="about.html"${page === "about" ? ' class="active"' : ""}>About</a>`,
-    hasContact ? `<a href="${base}#contact">Contact</a>` : ""
+    hasContact ? `<a href="#contact">Contact</a>` : ""
   ];
-  document.getElementById("nav").innerHTML = links.join("");
-  document.getElementById("footer").textContent = S.footer || "";
+  const linkMarkup = links.join("");
+  document.getElementById("nav").innerHTML = linkMarkup;
+  const footer = document.getElementById("footer");
+  footer.textContent = S.footer || "";
+
+  if (page !== "home" && hasContact) {
+    footer.insertAdjacentHTML("beforebegin", `
+      <div class="divider wrap"></div>
+      <section class="shared-contact" id="contact">
+        <div class="wrap">
+          <h2 class="section-title">Contact</h2>
+          <div class="buttons">${contactButtonsMarkup()}</div>
+        </div>
+      </section>
+    `);
+  }
 
   if (page === "home") {
     setupSmoothCenterScroll();
@@ -142,11 +163,8 @@ function renderHome() {
   }
 
   // contact + socials
-  const btns = [];
-  if (S.email) btns.push(`<a class="btn" href="mailto:${esc(S.email)}">Email</a>`);
-  (S.socials || []).forEach(s => btns.push(`<a class="btn alt" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`));
-  if (btns.length) {
-    document.getElementById("contact-buttons").innerHTML = btns.join("");
+  if (S.email || (S.socials && S.socials.length)) {
+    document.getElementById("contact-buttons").innerHTML = contactButtonsMarkup();
   } else {
     removeSection("contact");
   }

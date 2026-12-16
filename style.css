@@ -343,6 +343,7 @@ footer {
   font-size: 13px;
   font-family: var(--font-mono);
 }
+.shared-contact { padding-top: 4px; }
 
 /* ---------- project page ---------- */
 .project-head { padding: 56px 0 12px; }
