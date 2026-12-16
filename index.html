@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Noto+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=3" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" id="brand" href="index.html"></a>
+      <nav class="nav" id="nav"></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div id="hero-logo-wrap"></div>
+      <h1 id="hero-name"></h1>
+      <div class="tagline" id="hero-tagline"></div>
+      <p class="about" id="hero-about"></p>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="works">
+      <h2 class="section-title">Works</h2>
+      <div class="featured" id="featured"></div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="past-section">
+      <h2 class="section-title">Past Work</h2>
+      <ul class="past" id="past"></ul>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="experience-section">
+      <h2 class="section-title">Experience</h2>
+      <div class="timeline" id="experience"></div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="contact">
+      <h2 class="section-title">Contact</h2>
+      <div class="buttons" id="contact-buttons"></div>
+    </section>
+  </main>
+
+  <footer id="footer"></footer>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+  <script>renderHome();</script>
+</body>
+</html>

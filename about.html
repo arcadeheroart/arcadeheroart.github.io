@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About • Arcade Hero</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Noto+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=3" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" id="brand" href="index.html">Arcade Hero</a>
+      <nav class="nav" id="nav"></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="about-page">
+      <a class="back" href="index.html">&lt; Back to portfolio</a>
+      <h1 class="about-page-title">About Me</h1>
+
+      <div class="about-card">
+        <div class="avatar-box" id="avatar-wrap">
+          <img id="about-avatar" src="" alt="Avatar" />
+        </div>
+        <div class="about-content">
+          <div id="about-full-text"></div>
+          <div class="about-email-box" id="about-email-box"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer"></footer>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+  <script>renderAbout();</script>
+</body>
+</html>
