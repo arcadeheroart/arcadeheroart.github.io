@@ -203,7 +203,7 @@ function renderProject() {
 
   const images = p.images || [];
   const gallery = document.getElementById("gallery");
-  gallery.innerHTML = images.map((src, i) => `<div class="shot${i === 0 ? " cover" : ""}" data-idx="${i}">${mediaTag(src, p.title)}</div>`).join("");
+  gallery.innerHTML = images.map((src, i) => `<div class="shot" data-idx="${i}">${mediaTag(src, p.title)}</div>`).join("");
 
   // lightbox с навигацией влево/вправо
   const lb = document.getElementById("lightbox");

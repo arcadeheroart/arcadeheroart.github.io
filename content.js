@@ -66,7 +66,8 @@ Outside of client work, I’m also a game developer making my own small experime
         "images/stuff/hullrupture/sat2.gif",
         "images/stuff/hullrupture/band1t1.gif",
         "images/stuff/hullrupture/outer-ice-mod-upd.gif",
-        "images/stuff/hullrupture/shroomdrone.gif"
+        "images/stuff/hullrupture/shroomdrone.gif",
+        "images/stuff/hullrupture/mystical-gen-cam.gif"
       ]
     },
     {
@@ -87,7 +88,29 @@ Outside of client work, I’m also a game developer making my own small experime
         "images/stuff/slime3k/plant-punyhumans.gif",
         "images/stuff/slime3k/anvil-fall-promo.gif",
         "images/stuff/slime3k/reward_screen_mockup.gif",
-        "images/stuff/slime3k/3k_test_arcade_promo.png"
+        "images/stuff/slime3k/3k_test_arcade_promo.png",
+        "images/stuff/slime3k/5446-export.gif",
+        "images/stuff/slime3k/Badges.png",
+        "images/stuff/slime3k/absorbite-map-despotewe.png",
+        "images/stuff/slime3k/arcadehero-PrmN5ZzQQju7PLZyRWVvy-proj.gif"
+      ]
+    },
+        {
+      id: "slime3k-demake",
+      title: "Slime 3K: Demake",
+      year: "2024",
+      role: "Pixel Artist/Lead Artist",
+      link: "https://konfa-games.itch.io/slime-299k",
+      logo: "images/placeholder/logo-10.png",
+      text: "All the stuff",
+      images: [
+        "images/stuff/slime3k-demake/Game_GUI_GameOver_BG.png",
+        "images/stuff/slime3k-demake/Game_GUI_GameWin_BG.png",
+        "images/stuff/slime3k-demake/Hrk5x4.gif",
+        "images/stuff/slime3k-demake/beSj0n.png",
+        "images/stuff/slime3k-demake/gHIVLz.png",
+        "images/stuff/slime3k-demake/rH4-it.png",
+        "images/stuff/slime3k-demake/vis-Ti.png"
       ]
     },
     {
@@ -118,7 +141,28 @@ Outside of client work, I’m also a game developer making my own small experime
         "images/stuff/astebros/astebros-3.gif",
         "images/stuff/astebros/astebros-4.png",
         "images/stuff/astebros/astebros-portraits.png.webp",
-        "images/stuff/astebros/astebros-m-icons.png.webp"
+        "images/stuff/astebros/astebros-m-icons.png.webp",
+        "images/stuff/astebros/3.png",
+        "images/stuff/astebros/FvSZRe3akAU-X_0.png.webp",
+        "images/stuff/astebros/FvXYpSWX0AAOuMn.png.webp",
+        "images/stuff/astebros/arcadehero-4QaJQXwZlLGSQc4o5PpT1-mini_fx.gif"
+      ]
+    },
+        {
+      id: "babatn",
+      title: "Bob & Bernard Against The Nazis",
+      year: "TBA",
+      role: "Developer/Art Lead/Pixel Artist",
+      link: "https://store.steampowered.com/app/599580/Bob_Bernard_Against_The_Nazis/",
+      logo: "images/placeholder/logo-8.png",
+      text: "All the stuff",
+      images: [
+        "images/stuff/Babatn/ss_17709597a1ebfa84d9e38ca54ec12e0eeaa85dbd.jpg",
+        "images/stuff/Babatn/ss_2fbc4ef6b0c558d4c74f29cf8ab38302eec19b9e.jpg",
+        "images/stuff/Babatn/ss_3494701d66cff81ab5973cb239e56c3fe2bea66e.jpg",
+        "images/stuff/Babatn/ss_53daf1454d9854e899ece2caa1e89d266e0a0407.jpg",
+        "images/stuff/Babatn/ss_6b871b72f3c1e355883452b9afb5206b4ef7d688.jpg",
+        "images/stuff/Babatn/ss_7201d537fe11ca33527f34aed67a86529979b5fa.jpg"
       ]
     },
     {
@@ -135,7 +179,8 @@ Outside of client work, I’m also a game developer making my own small experime
         "images/stuff/directdrive/dd-3.webp",
         "images/stuff/directdrive/dd-4.webp",
         "images/stuff/directdrive/dd-5.png",
-        "images/stuff/directdrive/dd-6.gif"
+        "images/stuff/directdrive/dd-6.gif",
+        "images/stuff/directdrive/dd_vinyl_2x_1.png"
       ]
     },
     {
@@ -150,7 +195,11 @@ Outside of client work, I’m also a game developer making my own small experime
         "images/stuff/lume/lume-1.gif",
         "images/stuff/lume/lume-2.png",
         "images/stuff/lume/lume-3.png",
-        "images/stuff/lume/lume-4.png"
+        "images/stuff/lume/lume-4.png",
+        "images/stuff/lume/lume-5.png.webp",
+        "images/stuff/lume/lume-6.png.webp",
+        "images/stuff/lume/lume-7.png.webp",
+        "images/stuff/lume/lume-8.png"
       ]
     },
     {
@@ -179,7 +228,13 @@ Outside of client work, I’m also a game developer making my own small experime
       logo: "images/placeholder/logo-7.png",
       text: "Environments, tilesets, UI, and logo design.",
       images: [
-        "images/placeholder/ODS_effects.gif"
+        "images/stuff/ods/ODS_effects.gif",
+        "images/stuff/ods/CicgS1XUYAAlrD-.jpeg",
+        "images/stuff/ods/CpfskRSWEAA-XsI.jpeg",
+        "images/stuff/ods/CplSD_6WYAANWB0.jpeg",
+        "images/stuff/ods/CwH2dysWgAIfc_0.png",
+        "images/stuff/ods/CxyoEuyXgAAy1Fn.png",
+        "images/stuff/ods/ss_db520a86ed81d90233c0e61cb738058c23723d70.jpg"
       ]
     }
   ],

@@ -391,10 +391,6 @@ footer {
   max-height: 100%;
   object-fit: cover;
 }
-.gallery .shot.cover img {
-  object-fit: contain;
-}
-
 .pager {
   display: flex;
   justify-content: space-between;
