@@ -28,7 +28,7 @@ window.SITE = {
 
   /* ---------- 3. ОБО МНЕ (необязательно) ---------- */
   // Оставьте пустые кавычки "", чтобы скрыть блок.
-  about: "Hi! I'm a pixel artist who loves making characters, animations and tiny worlds for games. Open for commissions and collaborations.",
+  about: "Pixel artist with 10+ years of experience focusing on tilesets, environments, props, and icons — adaptable to any style or crafting a unique look for your game.",
   aboutPageText: `Hi! I’m a pixel artist with 10+ years of experience in game development. My main focus is tilesets, environments, props, and icons, and I love adapting to different art styles or crafting a unique visual look tailored to a specific project.
 
 Over the years, I’ve worked at Konfa Games (Hull Rupture, Slime 3K: Rise Against Despot, Slime 3K: Demake), as well as on Astebros, Demons of Asteborg DX, Direct Drive (Playdate), Lume and The Shifting Void, Rubi: The Wayward Mira, One Dog Story, and a bunch of other projects I can barely remember :D
@@ -50,10 +50,10 @@ Outside of client work, I’m also a game developer making my own small experime
       id: "hull-rupture",
       title: "Hull Rupture",
       year: "2026",
-      role: "Animation, 2D VFX, Props, Icons",
+      role: "Senior Pixel Artist / Full-time",
       link: "https://store.steampowered.com/app/4358660/Hull_Rupture/",
       logo: "images/placeholder/logo-2.png",
-      text: "Animation, 2D visual effects, props, icons, and achievement assets.",
+      text: "Character, Environment, VFX Animation, Props, Icons, Store Assets (Achievements)",
       images: [
         "images/stuff/hullrupture/GUNS-Showcase-Arcade.gif",
         "images/stuff/hullrupture/hull-rupture-achievements-pre.png",
@@ -74,10 +74,10 @@ Outside of client work, I’m also a game developer making my own small experime
       id: "slime-3k",
       title: "Slime 3K: Rise Against Despot",
       year: "2024",
-      role: "Animation, 2D VFX, Tilesets, Icons",
+      role: "Senior Pixel Artist / Full-time",
       link: "https://store.steampowered.com/app/2348610/Slime_3K_Rise_Against_Despot/",
       logo: "images/placeholder/logo-1.png",
-      text: "Animation, 2D visual effects, tilesets, icons, and store assets.",
+      text: "Character, Environment, VFX Animation, Tilesets, Icons, Store Assets (Achievements, Steam Cards, Emotions, Backgrounds)",
       images: [
         "images/stuff/slime3k/slime3k-1.png",
         "images/stuff/slime3k/slime3k-achievementicons.png",
@@ -99,7 +99,7 @@ Outside of client work, I’m also a game developer making my own small experime
       id: "slime3k-demake",
       title: "Slime 3K: Demake",
       year: "2024",
-      role: "Pixel Artist/Lead Artist",
+      role: "Lead Artist",
       link: "https://konfa-games.itch.io/slime-299k",
       logo: "images/placeholder/logo-10.png",
       text: "All the stuff",
@@ -117,10 +117,10 @@ Outside of client work, I’m also a game developer making my own small experime
       id: "demons-of-asteborg-dx",
       title: "Demons of Asteborg DX",
       year: "TBA",
-      role: "Pixel Artist",
+      role: "Contractor",
       link: "https://store.steampowered.com/app/4604530/Demons_of_Asteborg_DX/",
       logo: "images/placeholder/logo-4.png",
-      text: "Pixel art for Neofid Studios.",
+      text: "Character, VFX Animation, Icons, Tilesets, Backgrounds, UI",
       images: [
         "images/stuff/doa-dx/doa-dx-1.png",
         "images/stuff/doa-dx/doa=dx=2.png",
@@ -131,10 +131,10 @@ Outside of client work, I’m also a game developer making my own small experime
       id: "astebros",
       title: "Astebros",
       year: "2023",
-      role: "Tilesets, Backgrounds, Characters, Portraits, Icons, UI",
+      role: "Lead Artist / Contractor",
       link: "https://neofid-studios.com/products/pre-order-astebros-new-boxed-cartridge-with-printed-manual-for-sega-megadrive-genesis-i-ii-and-iii",
       logo: "images/placeholder/logo-3.png",
-      text: "Tilesets, backgrounds, characters, portraits, icons, and UI.",
+      text: "Character, VFX Animation, Icons, Tilesets, Backgrounds, UI",
       images: [
         "images/stuff/astebros/astebros-1.gif",
         "images/stuff/astebros/astebros-2.gif",
@@ -152,10 +152,10 @@ Outside of client work, I’m also a game developer making my own small experime
       id: "direct-drive",
       title: "Direct Drive",
       year: "2023",
-      role: "Character Animation, Pixel Art",
+      role: "Pixel Artist / Contractor",
       link: "https://play.date/games/direct-drive/",
       logo: "images/placeholder/logo-9.png",
-      text: "Character animation and pixel art for DAC Vector.",
+      text: "Character Animation, Cut Scenes, Additional Art, Poster Design, Store Assets, OST Cover",
       images: [
         "images/stuff/directdrive/dd-1.gif",
         "images/stuff/directdrive/dd-2.gif",
@@ -170,10 +170,10 @@ Outside of client work, I’m also a game developer making my own small experime
       id: "lume-and-the-shifting-void",
       title: "Lume and the Shifting Void",
       year: "TBA",
-      role: "Tilesets, Environments, Backgrounds, Characters, Animation, 2D VFX",
+      role: "Lead Artist / Contractor",
       link: "https://store.steampowered.com/app/1133470/?snr=1_5_9__205",
       logo: "images/placeholder/logo-5.png",
-      text: "Tilesets, environments, backgrounds, characters, animation, and 2D visual effects.",
+      text: "Lead Artist / Tilesets, Environments, Backgrounds, Character, VFX Animation",
       images: [
         "images/stuff/lume/lume-1.gif",
         "images/stuff/lume/lume-2.png",
@@ -189,10 +189,10 @@ Outside of client work, I’m also a game developer making my own small experime
       id: "rubi-the-wayward-mira",
       title: "Rubi: The Wayward Mira",
       year: "TBA",
-      role: "Pixel Artist",
+      role: "Pixel Artist / Contractor",
       link: "https://store.steampowered.com/app/1167110/Rubi_The_Wayward_Mira/",
       logo: "images/placeholder/logo-6.png",
-      text: "Tilesets, environments, animation, UI, and 2D visual effects.",
+      text: "Tilesets, Environments, Backgrounds, VFX Animation, UI",
       images: [
         "images/stuff/rubi/rubi-1.gif",
         "images/stuff/rubi/rubi-2.gif",
@@ -206,10 +206,10 @@ Outside of client work, I’m also a game developer making my own small experime
       id: "one-dog-story",
       title: "One Dog Story",
       year: "2017",
-      role: "Environments, Tilesets, UI, Logo Design",
+      role: "Pixel Artist / Contractor",
       link: "https://store.steampowered.com/app/588110/One_Dog_Story/",
       logo: "images/placeholder/logo-7.png",
-      text: "Environments, tilesets, UI, and logo design.",
+      text: "Environments, Tilesets, UI, Icons + Logo Design",
       images: [
         "images/stuff/ods/ODS_effects.gif",
         "images/stuff/ods/CicgS1XUYAAlrD-.jpeg",
@@ -224,9 +224,9 @@ Outside of client work, I’m also a game developer making my own small experime
 
   /* ---------- 5. ПРОШЛЫЕ РАБОТЫ (простой список без картинок) ---------- */
   past: [
-    { title: "Hull Rupture",  year: "2026", role: "Animation, 2D VFX, Props, Icons, Store Assets (Achievements)",      link: "https://store.steampowered.com/app/4358660/Hull_Rupture/" },
-    { title: "Slime 3K: Rise Against Despot",    year: "2024", role: "Animation, 2D VFX, Tilesets, Icons, Store Assets (Achievements, Steam Cards, Emotions, Backgrounds)",     link: "https://store.steampowered.com/app/2348610/Slime_3K_Rise_Against_Despot/" },
-    { title: "Astebros", year: "2023", role: "Tilesets, Backgrounds, Characters, Portraits, Icons, UI",   link: "https://neofid-studios.com/products/pre-order-astebros-new-boxed-cartridge-with-printed-manual-for-sega-megadrive-genesis-i-ii-and-iii" }
+    { title: "Hull Rupture",  year: "2026", role: "Character, Environment, VFX Animation, Props, Icons, Store Assets (Achievements)",      link: "https://store.steampowered.com/app/4358660/Hull_Rupture/" },
+    { title: "Slime 3K: Rise Against Despot",    year: "2024", role: "Character, Environment, VFX Animation, Tilesets, Icons, Store Assets (Achievements, Steam Cards, Emotions, Backgrounds)",     link: "https://store.steampowered.com/app/2348610/Slime_3K_Rise_Against_Despot/" },
+    { title: "Astebros", year: "2023", role: "Lead Artist / Character, VFX Animation, Icons, Tilesets, Backgrounds, UI",   link: "https://neofid-studios.com/products/pre-order-astebros-new-boxed-cartridge-with-printed-manual-for-sega-megadrive-genesis-i-ii-and-iii" }
   ],
 
   /* ---------- 6. ОПЫТ РАБОТЫ ---------- */
@@ -236,37 +236,37 @@ Outside of client work, I’m also a game developer making my own small experime
       period: "2023 - 2026",
       place: "Konfa Games (tinyBuild) / Senior Pixel Artist - Full Time",
       role: "Slime 3K Rise Against Despot, Slime 3K Demake, Hull Rupture",
-      text: "Characters, animations, tilesets and UI for indie games."
+      text: "Character, Environment, VFX Animation, Tilesets, Icons, UI"
     },
         {
       period: "2022 - 2024",
       place: "Neofid Studios / Contractor",
       role: "Astebros, Demons Of Asteborg DX",
-      text: "Characters, animations, icons, 2D VFX, tilesets and UI"
+      text: "Lead Artist / Character, VFX Animation, Icons, Tilesets, Backgrounds and UI"
     },
         {
       period: "2020 - 2022",
       place: "DAC Vector / Contractor",
       role: "Direct Drive",
-      text: "Character Animations, Generalist Pixel Artist"
+      text: "Character Animation, Cut Scenes, Additional Art, Poster Design, Store Assets, OST Cover"
     },
         {
       period: "2019 - 2021",
       place: "Howltide / Contractor",
       role: "Lume and the Shifting Void",
-      text: "Tilesets, environments, backgrounds, characters, animations, 2D VFX"
+      text: "Lead Artist / Tilesets, Environments, Backgrounds, Character, VFX Animation"
     },
         {
       period: "2018 - 2020",
       place: "Wayward Games / Contractor",
       role: "Rubi: The Wayward Mira",
-      text: "Tilesests, environments, animations, UI and 2D vfx"
+      text: "Tilesets, Environments, Backgrounds, VFX Animation, UI"
     },
     {
       period: "2016 - 2017",
       place: "Big Way Games / Contractor",
       role: "One Dog Story",
-      text: "Worked on environments, tilesets, some UI + logo design"
+      text: "Environments, Tilesets, UI, Icons + Logo Design"
     }
   ],
 
