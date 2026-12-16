@@ -57,6 +57,11 @@ Outside of client work, I’m also a game developer making my own small experime
       images: [
         "images/stuff/hullrupture/GUNS-Showcase-Arcade.gif",
         "images/stuff/hullrupture/hull-rupture-achievements-pre.png",
+        "images/stuff/hullrupture/bow-turret.gif",
+        "images/stuff/hullrupture/tesla-gun.gif",
+        "images/stuff/hullrupture/blackhole.gif",
+        "images/stuff/hullrupture/shooter-room.gif",
+        "images/stuff/hullrupture/basic-converter.gif",
         "images/stuff/hullrupture/element-zero1.gif",
         "images/stuff/hullrupture/sat2.gif",
         "images/stuff/hullrupture/band1t1.gif",
@@ -77,7 +82,12 @@ Outside of client work, I’m also a game developer making my own small experime
         "images/stuff/slime3k/slime3k-achievementicons.png",
         "images/stuff/slime3k/New abilities and meta.png",
         "images/stuff/slime3k/Effects.gif",
-        "images/stuff/slime3k/plant-punyhumans.gif"
+        "images/stuff/slime3k/Effects2.gif",
+        "images/stuff/slime3k/jaws.gif",
+        "images/stuff/slime3k/plant-punyhumans.gif",
+        "images/stuff/slime3k/anvil-fall-promo.gif",
+        "images/stuff/slime3k/reward_screen_mockup.gif",
+        "images/stuff/slime3k/3k_test_arcade_promo.png"
       ]
     },
     {
