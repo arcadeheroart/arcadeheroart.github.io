@@ -148,23 +148,6 @@ Outside of client work, I’m also a game developer making my own small experime
         "images/stuff/astebros/arcadehero-4QaJQXwZlLGSQc4o5PpT1-mini_fx.gif"
       ]
     },
-        {
-      id: "babatn",
-      title: "Bob & Bernard Against The Nazis",
-      year: "TBA",
-      role: "Developer/Art Lead/Pixel Artist",
-      link: "https://store.steampowered.com/app/599580/Bob_Bernard_Against_The_Nazis/",
-      logo: "images/placeholder/logo-8.png",
-      text: "All the stuff",
-      images: [
-        "images/stuff/Babatn/ss_17709597a1ebfa84d9e38ca54ec12e0eeaa85dbd.jpg",
-        "images/stuff/Babatn/ss_2fbc4ef6b0c558d4c74f29cf8ab38302eec19b9e.jpg",
-        "images/stuff/Babatn/ss_3494701d66cff81ab5973cb239e56c3fe2bea66e.jpg",
-        "images/stuff/Babatn/ss_53daf1454d9854e899ece2caa1e89d266e0a0407.jpg",
-        "images/stuff/Babatn/ss_6b871b72f3c1e355883452b9afb5206b4ef7d688.jpg",
-        "images/stuff/Babatn/ss_7201d537fe11ca33527f34aed67a86529979b5fa.jpg"
-      ]
-    },
     {
       id: "direct-drive",
       title: "Direct Drive",
