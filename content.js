@@ -67,7 +67,11 @@ Outside of client work, I’m also a game developer making my own small experime
         "images/stuff/hullrupture/outer-ice-mod-upd.gif",
         "images/stuff/hullrupture/shroomdrone.gif",
         "images/stuff/hullrupture/mystical-gen-cam.gif",
-        "images/stuff/hullrupture/slime3k-achievementicons.png"
+        "images/stuff/hullrupture/hull-rupture-achievements-1.png",
+        "images/stuff/hullrupture/hull-rupture-achievements-2.png",
+        "images/stuff/hullrupture/hull-rupture-achievements-3.png"
+
+
       ]
     },
     {
