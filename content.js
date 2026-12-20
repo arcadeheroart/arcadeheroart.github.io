@@ -56,7 +56,6 @@ Outside of client work, I’m also a game developer making my own small experime
       text: "Character, Environment, VFX Animation, Props, Icons, Store Assets (Achievements)",
       images: [
         "images/stuff/hullrupture/GUNS-Showcase-Arcade.gif",
-        "images/stuff/hullrupture/hull-rupture-achievements-pre.png",
         "images/stuff/hullrupture/bow-turret.gif",
         "images/stuff/hullrupture/tesla-gun.gif",
         "images/stuff/hullrupture/blackhole.gif",
@@ -67,7 +66,8 @@ Outside of client work, I’m also a game developer making my own small experime
         "images/stuff/hullrupture/band1t1.gif",
         "images/stuff/hullrupture/outer-ice-mod-upd.gif",
         "images/stuff/hullrupture/shroomdrone.gif",
-        "images/stuff/hullrupture/mystical-gen-cam.gif"
+        "images/stuff/hullrupture/mystical-gen-cam.gif",
+        "images/stuff/hullrupture/slime3k-achievementicons.png"
       ]
     },
     {
